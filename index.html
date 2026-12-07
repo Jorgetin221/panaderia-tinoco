@@ -5,15 +5,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Panadería Tinoco | Pan artesanal en Ario de Rosales, Michoacán desde 2001</title>
-  <meta name="description" content="Panadería Tinoco: pan tradicional mexicano 100% ariense, hecho a mano en Ario de Rosales, Michoacán, desde 2001. Pan dulce, bolillo, pan de feite y Rosca de Reyes por encargo. Calle Alatriste 130. Tel. 443 463 5712.">
+  <meta name="description" content="Panadería Tinoco, de la familia Tinoco Corona: pan tradicional mexicano 100% ariense, hecho a mano en Ario de Rosales, Michoacán, desde 2001. Pan dulce, bolillo, pan de feite y Rosca de Reyes por encargo. Calle Alatriste 130. Tel. 443 463 5712.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://jorgetin221.github.io/panaderia-tinoco/">
   <meta name="geo.region" content="MX-MIC">
   <meta name="geo.placename" content="Ario de Rosales">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&amp;family=Nunito+Sans:wght@400;600;700;800&amp;display=swap">
+  <link rel="preload" href="fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <link rel="preload" as="image" href="img/pan-dulce-canasta.webp" type="image/webp">
 
@@ -21,7 +20,7 @@
   <meta property="og:locale" content="es_MX">
   <meta property="og:site_name" content="Panadería Tinoco">
   <meta property="og:title" content="Panadería Tinoco | Pan artesanal en Ario de Rosales desde 2001">
-  <meta property="og:description" content="Pan tradicional mexicano, 100% ariense, hecho a mano todos los días. Pan dulce, bolillo, pan de feite y Rosca de Reyes por encargo.">
+  <meta property="og:description" content="Antes de que amanezca en Ario, ya huele a pan. La familia Tinoco Corona hornea pan tradicional mexicano hecho a mano desde 2001.">
   <meta property="og:url" content="https://jorgetin221.github.io/panaderia-tinoco/">
   <meta property="og:image" content="https://jorgetin221.github.io/panaderia-tinoco/img/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -34,7 +33,7 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
   <link rel="manifest" href="site.webmanifest">
-  <meta name="theme-color" content="#4a2c1a">
+  <meta name="theme-color" content="#1b2142">
 
   <script type="application/ld+json">
   {
@@ -44,7 +43,7 @@
     "name": "Panadería Tinoco",
     "alternateName": "Panaderia Tinoco Ario de Rosales",
     "slogan": "Auténtico sabor artesanal",
-    "description": "Panadería artesanal familiar en Ario de Rosales, Michoacán, fundada en 2001 por Jorge Luis Tinoco García. Pan tradicional mexicano 100% ariense hecho a mano todos los días: pan dulce, bolillo, pan blanco, pan de feite y Rosca de Reyes por encargo.",
+    "description": "Panadería artesanal de la familia Tinoco Corona en Ario de Rosales, Michoacán, fundada en 2001 por Jorge Luis Tinoco García. Pan tradicional mexicano 100% ariense hecho a mano todos los días: pan dulce, bolillo, pan blanco, pan de feite y Rosca de Reyes por encargo.",
     "url": "https://jorgetin221.github.io/panaderia-tinoco/",
     "logo": "https://jorgetin221.github.io/panaderia-tinoco/img/logo.png",
     "image": [
@@ -139,23 +138,22 @@
 
   <a class="skip" href="#contenido">Saltar al contenido</a>
 
-  <header class="cabecera">
+  <header class="cabecera" id="cabecera">
     <div class="wrap">
       <a class="marca" href="#inicio" aria-label="Panadería Tinoco, inicio">
-        <img src="img/logo.webp" width="58" height="52" alt="">
+        <img src="img/logo.webp" width="54" height="48" alt="">
         <span>Panadería Tinoco</span>
       </a>
       <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
         <svg aria-hidden="true"><use href="#i-menu"></use></svg>
       </button>
       <nav class="menu" id="menu" aria-label="Principal">
-        <a href="#historia">Historia</a>
-        <a href="#pan">Nuestro pan</a>
+        <a href="#historia">Nuestra historia</a>
+        <a href="#pan">El pan</a>
         <a href="#rosca">Rosca de Reyes</a>
         <a href="#favoritos">Favoritos</a>
         <a href="#visitanos">Horario</a>
-        <a href="#preguntas">Preguntas</a>
-        <a class="btn btn--primario" href="tel:+524434635712">
+        <a class="btn btn--brasa" href="tel:+524434635712">
           <svg aria-hidden="true"><use href="#i-tel"></use></svg>Llamar
         </a>
       </nav>
@@ -163,179 +161,244 @@
   </header>
 
   <main id="contenido">
-    <section class="hero" id="inicio">
+
+    <section class="portada" id="inicio" aria-labelledby="titulo-portada">
       <div class="wrap">
         <div>
           <p class="estado" id="estado" hidden></p>
-          <span class="eyebrow">Ario de Rosales, Michoacán · Desde 2001</span>
-          <h1>Pan artesanal, <em>hecho a mano</em> todos los días</h1>
-          <p class="lead">Pan tradicional mexicano, 100% ariense. Pan dulce, bolillo y pan de feite recién salidos del horno, desde las 6 de la mañana.</p>
+          <h1 id="titulo-portada">
+            <span class="linea"><span>Antes de que</span></span>
+            <span class="linea"><span>amanezca en Ario,</span></span>
+            <span class="linea"><span>ya huele a pan.</span></span>
+          </h1>
+          <p class="lead">Desde 2001, la familia Tinoco Corona hornea pan tradicional mexicano, 100% ariense, hecho a mano en la calle Alatriste de Ario de Rosales, Michoacán.</p>
           <div class="botones">
-            <a class="btn btn--primario" href="tel:+524434635712">
-              <svg aria-hidden="true"><use href="#i-tel"></use></svg>Llamar: 443 463 5712
+            <a class="btn btn--brasa" href="tel:+524434635712">
+              <svg aria-hidden="true"><use href="#i-tel"></use></svg>Llamar al 443 463 5712
             </a>
-            <a class="btn btn--borde" href="https://www.google.com/maps/search/?api=1&amp;query=Panaderia+Tinoco+Calle+Alatriste+130+Ario+de+Rosales+Michoacan" target="_blank" rel="noopener">
+            <a class="btn btn--linea" href="https://www.google.com/maps/search/?api=1&amp;query=Panaderia+Tinoco+Calle+Alatriste+130+Ario+de+Rosales+Michoacan" target="_blank" rel="noopener">
               <svg aria-hidden="true"><use href="#i-mapa"></use></svg>Cómo llegar
             </a>
           </div>
         </div>
-        <figure class="hero-foto">
-          <img src="img/pan-dulce-canasta.webp" width="768" height="576" fetchpriority="high"
-            alt="Canasta de mimbre llena de pan dulce recién horneado: bolillos, orejas, conchas rosas y galletas">
-          <div class="sello" aria-hidden="true">
-            <div><b>25</b><span>AÑOS EN<br>ARIO</span></div>
+        <figure class="portada-foto">
+          <svg class="vapor" viewBox="0 0 160 120" aria-hidden="true">
+            <path d="M50 110c-14-18 14-30 0-50s14-32 0-52"/>
+            <path d="M80 112c-14-18 14-30 0-50s14-32 0-52"/>
+            <path d="M110 110c-14-18 14-30 0-50s14-32 0-52"/>
+          </svg>
+          <div class="arco">
+            <img src="img/pan-dulce-canasta.webp" width="768" height="576" fetchpriority="high"
+              alt="Canasta de mimbre llena de pan dulce recién horneado: bolillos, orejas, conchas rosas y galletas">
           </div>
-          <figcaption class="chip-fb">
+          <figcaption>
             <svg aria-hidden="true"><use href="#i-corazon"></use></svg>
             <span><strong>1,8 mil</strong> reacciones en Facebook</span>
           </figcaption>
         </figure>
       </div>
+      <a class="bajar" href="#historia">Conoce nuestra historia</a>
     </section>
 
-    <div class="datos" role="region" aria-label="Datos rápidos">
-      <div class="wrap">
-        <div class="dato"><small>Fundada</small><strong>2001, Ario de Rosales</strong></div>
-        <div class="dato"><small>Mañanas</small><strong>Diario 6:00–8:00</strong></div>
-        <div class="dato"><small>Tardes</small><strong>Lun–Vie 1:30–8:00 p.m.</strong></div>
-        <div class="dato"><small>Dirección</small><strong>Alatriste 130</strong></div>
+    <div class="cinta" aria-hidden="true">
+      <div class="cinta-pista">
+        <span>Bolillo</span><i></i><span>Concha</span><i></i><span>Pan de feite</span><i></i><span>Oreja</span><i></i><span>Pan de canela</span><i></i><span>Rosca de Reyes</span><i></i><span>Pan de muerto</span><i></i><span>Cuernito</span><i></i>
+        <span>Bolillo</span><i></i><span>Concha</span><i></i><span>Pan de feite</span><i></i><span>Oreja</span><i></i><span>Pan de canela</span><i></i><span>Rosca de Reyes</span><i></i><span>Pan de muerto</span><i></i><span>Cuernito</span><i></i>
       </div>
     </div>
 
-    <section class="seccion historia" id="historia">
-      <div class="wrap">
-        <aside class="aparece">
-          <figure>
+    <section class="dia" id="historia" aria-labelledby="titulo-historia">
+      <div class="cielo" aria-hidden="true">
+        <div class="astro"></div>
+        <svg class="pueblo" viewBox="0 0 1440 220" preserveAspectRatio="xMidYMax slice">
+          <path fill="currentColor" d="M0 220V150h60v-24l30-22 30 22v24h50v-40h70v40h40v-30l40-28 40 28v30h60V96l14-30 14 30v-6h18V60l26-40 26 40v30h18v-6l14 26v50h50v-36h80v36h40v-26l34-24 34 24v26h60v-46h90v46h40v-30l36-26 36 26v30h70v-40l30-20 30 20v40h60v-28h80v28h48v70z"/>
+        </svg>
+      </div>
+
+      <div class="dia-intro">
+        <div class="wrap">
+          <h2 id="titulo-historia">Un día con la familia Tinoco Corona</h2>
+          <p>Somos cuatro: un panadero, la mujer que atiende el mostrador y dos hijos que crecieron entre harina. Así se nos va el día.</p>
+        </div>
+      </div>
+
+      <article class="capitulo capitulo--noche" data-cielo="noche">
+        <div class="wrap">
+          <div class="capitulo-foto">
             <img src="img/pan-de-muerto-manos.webp" width="768" height="710" loading="lazy"
               alt="Manos de panadero sosteniendo un pan de muerto recién espolvoreado con azúcar">
-            <span class="anio" aria-hidden="true">2001</span>
-            <figcaption>“El arte de hacer pan”, nuestra foto con más de 1,3 mil reacciones.</figcaption>
-          </figure>
-        </aside>
-        <article class="relato">
-          <span class="eyebrow">Familia Tinoco</span>
-          <h2>Nuestra historia: una vida hecha pan</h2>
-          <p class="frase">Una vida, una experiencia y una historia que se disfruta bocado a bocado.</p>
-          <p>Hay historias que no se cuentan: se hornean. La de Panadería Tinoco empezó mucho antes de tener nombre, cuando Jorge Luis Tinoco García era apenas un niño y cruzó por primera vez la puerta de esta misma panadería en Ario de Rosales. No llegó como cliente; llegó a trabajar. Ahí, entre costales de harina y el calor del horno, aprendió que el pan no se apura, que la masa tiene su propio tiempo y que las manos, con los años, terminan sabiendo lo que los ojos todavía no ven.</p>
-          <p>Fueron años de madrugadas. De levantarse cuando el pueblo aún dormía, de amasar, formar, esperar y volver a empezar. Años de mirar con atención a quienes sabían más, de equivocarse y corregir, de cansarse y no rendirse. Cada pieza que salía del horno era una lección, y cada mañana, una promesa silenciosa: algún día este oficio tendría su propio nombre.</p>
-          <blockquote>“El pan no se apura. Tiene su tiempo, como todo lo que vale la pena.”</blockquote>
-          <p>Ese día llegó en 2001. Con el trabajo de toda una vida y un sueño que nunca soltó, Jorge Luis logró abrir su propio negocio. No la imaginó como un negocio más, sino como un lugar donde la gente de Ario pudiera encontrar, todos los días, el pan de siempre: honesto, artesanal, hecho a mano y con el sabor de nuestra tierra.</p>
-          <p>Desde entonces, Panadería Tinoco es mucho más que un horno encendido. Es el aroma que sale a la calle Alatriste antes de que amanezca; el pan dulce que acompaña el café de la tarde; el bolillo que llega calientito a la mesa; el pan de feite que sabe a casa. Es pan tradicional mexicano, 100% ariense, hecho por manos que aprendieron el oficio desde niñas.</p>
-          <p>Cada mañana volvemos a empezar con la misma esperanza y las mismas ganas del primer día: que en tu mesa nunca falte un buen pan artesanal. Porque para nosotros, hornear no es solo un trabajo. Es la forma más sencilla de decir que aquí, en Ario de Rosales, las cosas todavía se hacen con el corazón.</p>
-          <p class="firma">— Familia Tinoco</p>
-        </article>
-      </div>
+          </div>
+          <div class="capitulo-texto">
+            <span class="hora">De madrugada</span>
+            <h3>Unas manos que aprendieron de niñas</h3>
+            <p>Mientras Ario todavía duerme, Jorge Luis Tinoco García enciende el horno. Lo hace en la misma panadería a la que llegó a trabajar siendo apenas un niño, entre costales de harina y el calor de las charolas, aprendiendo que la masa tiene su propio tiempo y que las manos, con los años, terminan sabiendo lo que los ojos todavía no ven.</p>
+            <p>Fueron años de madrugadas y de una promesa callada: algún día este oficio tendría su propio nombre. Ese día llegó en 2001, cuando con el trabajo de toda una vida abrió Panadería Tinoco.</p>
+            <blockquote>“El pan no se apura. Tiene su tiempo, como todo lo que vale la pena.”</blockquote>
+          </div>
+        </div>
+      </article>
+
+      <article class="capitulo capitulo--dia capitulo--amanecer invertido" data-cielo="amanecer">
+        <div class="wrap">
+          <div class="capitulo-foto">
+            <img src="img/pan-dulce-surtido.webp" width="750" height="710" loading="lazy"
+              alt="Canasta de pan dulce surtido lista en el mostrador">
+          </div>
+          <div class="capitulo-texto">
+            <span class="hora">6:00 de la mañana</span>
+            <h3>Ella abre la puerta</h3>
+            <p>Cuando el pan todavía está tibio, su esposa abre el mostrador. Todos los días, sin falta, es ella quien lo vende: quien acomoda las charolas, quien envuelve cada pieza con cuidado y quien recibe a cada vecino con los buenos días.</p>
+            <p>Si el horno es el corazón de la casa, el mostrador es su sonrisa. Muchas mañanas de Ario empiezan ahí, con una bolsa de pan caliente y una plática breve antes del café.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="capitulo capitulo--dia capitulo--manana" data-cielo="manana">
+        <div class="wrap">
+          <div class="capitulo-foto">
+            <img src="img/bolillos.webp" width="768" height="710" loading="lazy"
+              alt="Montón de bolillos dorados recién salidos del horno, listos para el reparto">
+          </div>
+          <div class="capitulo-texto">
+            <span class="hora">Toda la mañana</span>
+            <h3>De punta a punta del pueblo</h3>
+            <p>Uno de nuestros hijos sale a repartir todos los días. Recorre Ario de Rosales de un extremo a otro para que el bolillo llegue calientito a tiendas, negocios y mesas de todo el pueblo. Llueva o haga frío, el pan sale a tiempo.</p>
+            <svg class="ruta" viewBox="0 0 520 150" role="img" aria-label="Ruta de reparto que sale de la panadería y recorre todo el pueblo">
+              <path class="camino" d="M20 110 C 90 20, 150 140, 230 70 S 360 10, 400 80 S 470 130, 500 40"/>
+              <path class="camino-lleno" id="camino-lleno" d="M20 110 C 90 20, 150 140, 230 70 S 360 10, 400 80 S 470 130, 500 40"/>
+              <circle class="parada" cx="20" cy="110" r="8"/>
+              <circle class="parada" cx="230" cy="70" r="6"/>
+              <circle class="parada" cx="400" cy="80" r="6"/>
+              <circle class="parada" cx="500" cy="40" r="8"/>
+              <g id="canasta"><circle class="canasta" r="11"/></g>
+              <text x="4" y="140">Alatriste 130</text>
+              <text x="410" y="22">todo Ario</text>
+            </svg>
+          </div>
+        </div>
+      </article>
+
+      <article class="capitulo capitulo--dia capitulo--tarde invertido" data-cielo="tarde">
+        <div class="wrap">
+          <div class="capitulo-foto">
+            <img src="img/pan-dulce-casa.webp" width="720" height="710" loading="lazy"
+              alt="Pan dulce glaseado y piezas espolvoreadas con azúcar del segundo horneado">
+          </div>
+          <div class="capitulo-texto">
+            <span class="hora">1:30 de la tarde</span>
+            <h3>Los hijos que crecieron entre harina</h3>
+            <p>Nuestros dos hijos aprendieron a caminar entre el olor a pan y el ruido de las charolas. Hoy ayudan en todo lo que hace falta: a hornear, a cargar, a despachar y a cuidar que nada falte.</p>
+            <p>De lunes a viernes, a la 1:30, la panadería vuelve a abrir con el segundo horneado del día, para que el pan dulce acompañe el café de la tarde.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="capitulo capitulo--noche final" data-cielo="anochecer">
+        <div class="wrap">
+          <span class="hora">8:00 de la noche</span>
+          <h3>Y mañana, otra vez</h3>
+          <p>Se apaga el horno, se lavan las charolas y la casa se queda en silencio unas horas. Mañana, antes de que amanezca, volveremos a empezar con las mismas ganas del primer día: que en tu mesa nunca falte un buen pan artesanal. Porque aquí, en Ario de Rosales, las cosas todavía se hacen con el corazón.</p>
+          <span class="firma">Familia Tinoco Corona</span>
+        </div>
+      </article>
     </section>
 
-    <section class="seccion" id="pan">
+    <section class="seccion" id="pan" aria-labelledby="titulo-pan">
       <div class="wrap">
-        <div class="titulo">
-          <span class="eyebrow">Nuestro pan</span>
-          <h2>Recién salido del horno, dos veces al día</h2>
+        <div class="encabezado">
+          <h2 id="titulo-pan">Recién salido del horno, dos veces al día</h2>
           <p>Horneamos en la mañana y en la tarde para que siempre te lleves pan fresco. Precios por pieza.</p>
         </div>
-        <div class="panes">
-          <article class="pan aparece">
-            <img src="img/pan-dulce-plato.webp" width="720" height="710" loading="lazy"
-              alt="Pan dulce surtido: concha rosa, orejas, cuernitos y bolillos">
-            <div class="pan-cuerpo">
-              <h3>Pan dulce</h3>
-              <p>Pan dulce tradicional surtido, recién horneado, para la merienda, el café o el chocolate.</p>
-              <div class="precio"><span><b>$7</b> mañana</span><span><b>$6</b> tarde</span></div>
-            </div>
-          </article>
-          <article class="pan aparece">
-            <img src="img/bolillo-cerca.webp" width="768" height="710" loading="lazy"
-              alt="Bolillos dorados y crujientes vistos de cerca">
-            <div class="pan-cuerpo">
-              <h3>Bolillo y pan blanco</h3>
-              <p>Bolillo artesanal crujiente por fuera y suave por dentro, ideal para tortas y para acompañar la comida.</p>
-              <div class="precio"><span><b>$7</b> mañana</span><span><b>$6</b> tarde</span></div>
-            </div>
-          </article>
-          <article class="pan aparece">
-            <img src="img/jarrito-y-pan.webp" width="768" height="576" loading="lazy"
-              alt="Canasta de pan junto a un jarro de barro pintado con el nombre de Panadería Tinoco y una muñeca artesanal mexicana">
-            <div class="pan-cuerpo">
-              <h3>Pan de feite</h3>
-              <p>Pan de feite tradicional de la región, horneado en casa como se ha hecho siempre.</p>
-              <div class="precio"><span><b>$8</b> ambos turnos</span></div>
-            </div>
-          </article>
-        </div>
+        <ul class="panes">
+          <li class="pan">
+            <div class="pan-foto"><img src="img/pan-dulce-plato.webp" width="720" height="710" loading="lazy" alt="Pan dulce surtido: concha rosa, orejas, cuernitos y bolillos"></div>
+            <h3>Pan dulce</h3>
+            <p>Pan dulce tradicional surtido, recién horneado, para la merienda, el café o el chocolate.</p>
+            <div class="precio"><span><b>$7</b>mañana</span><span><b>$6</b>tarde</span></div>
+          </li>
+          <li class="pan">
+            <div class="pan-foto"><img src="img/bolillo-cerca.webp" width="768" height="710" loading="lazy" alt="Bolillos dorados y crujientes vistos de cerca"></div>
+            <h3>Bolillo y pan blanco</h3>
+            <p>Bolillo artesanal crujiente por fuera y suave por dentro, ideal para tortas y para acompañar la comida.</p>
+            <div class="precio"><span><b>$7</b>mañana</span><span><b>$6</b>tarde</span></div>
+          </li>
+          <li class="pan">
+            <div class="pan-foto"><img src="img/jarrito-y-pan.webp" width="768" height="576" loading="lazy" alt="Canasta de pan junto a un jarro de barro pintado con el nombre de Panadería Tinoco y una muñeca artesanal mexicana"></div>
+            <h3>Pan de feite</h3>
+            <p>Pan de feite tradicional de la región, horneado en casa como se ha hecho siempre.</p>
+            <div class="precio"><span><b>$8</b>en ambos turnos</span></div>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section class="seccion" id="rosca" style="padding-top:0">
+    <section class="rosca" id="rosca" aria-labelledby="titulo-rosca">
       <div class="wrap">
-        <div class="rosca aparece">
-          <div class="rosca-texto">
-            <span class="eyebrow">Temporada de Reyes</span>
-            <h2>Aparta tu Rosca de Reyes</h2>
-            <p>Rosca de Reyes artesanal por encargo, en varios tamaños, para compartir en familia este 6 de enero. El precio depende del tamaño. Apártala con anticipación en el mostrador o por teléfono.</p>
-            <a class="btn btn--miel" href="tel:+524434635712">
-              <svg aria-hidden="true"><use href="#i-tel"></use></svg>Apartar mi rosca
-            </a>
-          </div>
+        <div>
+          <h2 id="titulo-rosca">Aparta tu Rosca de Reyes</h2>
+          <p>Rosca de Reyes artesanal por encargo, en varios tamaños, para compartir en familia este 6 de enero. El precio depende del tamaño. Apártala con anticipación en el mostrador o por teléfono.</p>
+          <a class="btn btn--brasa" href="tel:+524434635712">
+            <svg aria-hidden="true"><use href="#i-tel"></use></svg>Apartar mi rosca
+          </a>
+        </div>
+        <div class="rosca-foto">
           <img src="img/rosca-de-reyes.webp" width="768" height="703" loading="lazy"
             alt="Rosca de Reyes de Panadería Tinoco con ate de colores, higo y cereza">
         </div>
       </div>
     </section>
 
-    <section class="seccion favoritos" id="favoritos">
+    <section class="seccion favoritos" id="favoritos" aria-labelledby="titulo-favoritos">
       <div class="wrap">
-        <div class="titulo">
-          <span class="eyebrow">Los favoritos de Ario</span>
-          <h2>Las fotos que más les gustaron en Facebook</h2>
-          <p>Nuestra comunidad ha hablado: estas son las publicaciones con más reacciones en la página de la panadería. Toca una foto para verla en grande.</p>
+        <div class="encabezado">
+          <h2 id="titulo-favoritos">Las fotos que más les gustaron en Facebook</h2>
+          <p>Estas son las publicaciones con más reacciones en la página de la panadería. Toca una foto para verla en grande.</p>
         </div>
-        <ul class="galeria" id="galeria">
-          <li class="aparece"><button type="button" data-likes="719"><img src="img/pan-dulce-surtido.webp" width="750" height="710" loading="lazy" alt="Canasta de pan dulce surtido con campechanas, orejas, rosquillas y conchas"><span class="pie"><span>Pan dulce surtido</span><span class="likes"><svg aria-hidden="true"><use href="#i-corazon"></use></svg>719</span></span></button></li>
-          <li class="aparece"><button type="button" data-likes="463"><img src="img/pan-dulce-casa.webp" width="720" height="710" loading="lazy" alt="Pan dulce glaseado y piezas espolvoreadas con azúcar"><span class="pie"><span>Pan dulce de la casa</span><span class="likes"><svg aria-hidden="true"><use href="#i-corazon"></use></svg>463</span></span></button></li>
-          <li class="aparece"><button type="button" data-likes="414"><img src="img/pan-de-canela.webp" width="720" height="710" loading="lazy" alt="Panes de canela recién horneados"><span class="pie"><span>Pan de canela</span><span class="likes"><svg aria-hidden="true"><use href="#i-corazon"></use></svg>414</span></span></button></li>
-          <li class="aparece"><button type="button" data-likes="339"><img src="img/variedad-pan-dulce.webp" width="714" height="710" loading="lazy" alt="Variedad de pan dulce vista desde arriba: conchas, cuernitos, orejas y más"><span class="pie"><span>Variedad para el postre</span><span class="likes"><svg aria-hidden="true"><use href="#i-corazon"></use></svg>339</span></span></button></li>
-          <li class="aparece"><button type="button" data-likes="319"><img src="img/bolillos-canasta.webp" width="768" height="512" loading="lazy" alt="Canasta de bolillos con el logotipo de Panadería Tinoco"><span class="pie"><span>Bolillo para tus cenas</span><span class="likes"><svg aria-hidden="true"><use href="#i-corazon"></use></svg>319</span></span></button></li>
-          <li class="aparece"><button type="button" data-likes="250"><img src="img/bolillos.webp" width="768" height="710" loading="lazy" alt="Montón de bolillos dorados recién salidos del horno"><span class="pie"><span>Bolillo recién horneado</span><span class="likes"><svg aria-hidden="true"><use href="#i-corazon"></use></svg>250</span></span></button></li>
-          <li class="aparece"><button type="button" data-likes="229"><img src="img/pan-surtido-plato.webp" width="768" height="710" loading="lazy" alt="Plato con conchas, dona de coco, rosca de canela y bolillos"><span class="pie"><span>Para acompañar el café</span><span class="likes"><svg aria-hidden="true"><use href="#i-corazon"></use></svg>229</span></span></button></li>
-          <li class="aparece"><button type="button" data-likes="144"><img src="img/canasta-pan-dulce.webp" width="720" height="710" loading="lazy" alt="Pan dulce variado: moños, conchas, donas de coco y bolillos"><span class="pie"><span>Para consentirte</span><span class="likes"><svg aria-hidden="true"><use href="#i-corazon"></use></svg>144</span></span></button></li>
-          <li class="aparece"><button type="button" data-likes="140"><img src="img/bolillos-plato.webp" width="768" height="576" loading="lazy" alt="Plato con bolillos sobre una mesa llena de pan"><span class="pie"><span>Navidad con sabor</span><span class="likes"><svg aria-hidden="true"><use href="#i-corazon"></use></svg>140</span></span></button></li>
-        </ul>
+        <div class="columnas" id="galeria">
+          <div class="columna" data-velocidad="-40">
+            <button class="foto-fav" type="button" data-likes="719"><img src="img/pan-dulce-surtido.webp" width="750" height="710" loading="lazy" alt="Canasta de pan dulce surtido con campechanas, orejas, rosquillas y conchas"><span class="pie"><span>Pan dulce surtido</span><span class="likes"><svg aria-hidden="true"><use href="#i-corazon"></use></svg>719</span></span></button>
+            <button class="foto-fav" type="button" data-likes="339"><img src="img/variedad-pan-dulce.webp" width="714" height="710" loading="lazy" alt="Variedad de pan dulce vista desde arriba: conchas, cuernitos, orejas y más"><span class="pie"><span>Variedad para el postre</span><span class="likes"><svg aria-hidden="true"><use href="#i-corazon"></use></svg>339</span></span></button>
+            <button class="foto-fav" type="button" data-likes="229"><img src="img/pan-surtido-plato.webp" width="768" height="710" loading="lazy" alt="Plato con conchas, dona de coco, rosca de canela y bolillos"><span class="pie"><span>Para acompañar el café</span><span class="likes"><svg aria-hidden="true"><use href="#i-corazon"></use></svg>229</span></span></button>
+          </div>
+          <div class="columna" data-velocidad="50">
+            <button class="foto-fav" type="button" data-likes="463"><img src="img/pan-dulce-casa.webp" width="720" height="710" loading="lazy" alt="Pan dulce glaseado y piezas espolvoreadas con azúcar"><span class="pie"><span>Pan dulce de la casa</span><span class="likes"><svg aria-hidden="true"><use href="#i-corazon"></use></svg>463</span></span></button>
+            <button class="foto-fav" type="button" data-likes="319"><img src="img/bolillos-canasta.webp" width="768" height="512" loading="lazy" alt="Canasta de bolillos con el logotipo de Panadería Tinoco"><span class="pie"><span>Bolillo para tus cenas</span><span class="likes"><svg aria-hidden="true"><use href="#i-corazon"></use></svg>319</span></span></button>
+            <button class="foto-fav" type="button" data-likes="144"><img src="img/canasta-pan-dulce.webp" width="720" height="710" loading="lazy" alt="Pan dulce variado: moños, conchas, donas de coco y bolillos"><span class="pie"><span>Para consentirte</span><span class="likes"><svg aria-hidden="true"><use href="#i-corazon"></use></svg>144</span></span></button>
+          </div>
+          <div class="columna" data-velocidad="-20">
+            <button class="foto-fav" type="button" data-likes="414"><img src="img/pan-de-canela.webp" width="720" height="710" loading="lazy" alt="Panes de canela recién horneados"><span class="pie"><span>Pan de canela</span><span class="likes"><svg aria-hidden="true"><use href="#i-corazon"></use></svg>414</span></span></button>
+            <button class="foto-fav" type="button" data-likes="250"><img src="img/bolillos.webp" width="768" height="710" loading="lazy" alt="Montón de bolillos dorados recién salidos del horno"><span class="pie"><span>Bolillo recién horneado</span><span class="likes"><svg aria-hidden="true"><use href="#i-corazon"></use></svg>250</span></span></button>
+            <button class="foto-fav" type="button" data-likes="140"><img src="img/bolillos-plato.webp" width="768" height="576" loading="lazy" alt="Plato con bolillos sobre una mesa llena de pan"><span class="pie"><span>Navidad con sabor</span><span class="likes"><svg aria-hidden="true"><use href="#i-corazon"></use></svg>140</span></span></button>
+          </div>
+        </div>
         <p class="mas-fb">
-          <a class="btn btn--primario" href="https://www.facebook.com/panaderiatinoco/" target="_blank" rel="noopener">Ver más en nuestro Facebook</a>
+          <a class="btn btn--tinta" href="https://www.facebook.com/panaderiatinoco/" target="_blank" rel="noopener">Ver más en nuestro Facebook</a>
         </p>
       </div>
     </section>
 
-    <section class="seccion visita" id="visitanos">
+    <section class="seccion visita" id="visitanos" aria-labelledby="titulo-visita">
       <div class="wrap">
         <div>
-          <div class="titulo" style="margin-bottom:24px">
-            <span class="eyebrow">Visítanos</span>
-            <h2>Horario y ubicación</h2>
+          <div class="encabezado" style="margin-bottom:34px">
+            <h2 id="titulo-visita">Te esperamos en el mostrador</h2>
           </div>
-          <div class="tarjeta">
-            <h3>Horario</h3>
-            <table class="horario">
-              <tbody>
-                <tr data-dias="1,2,3,4,5"><th scope="row">Lunes a viernes</th><td>6:00–8:00 a.m. · 1:30–8:00 p.m.</td></tr>
-                <tr data-dias="6"><th scope="row">Sábado</th><td>6:00–8:00 a.m.</td></tr>
-                <tr data-dias="0"><th scope="row">Domingo</th><td>6:00–8:00 a.m.</td></tr>
-              </tbody>
-            </table>
-            <p class="nota">Temporada navideña: 24 y 31 de diciembre y 6 de enero, horario normal. Cerrado el 25 de diciembre y el 1 de enero.</p>
-          </div>
-          <div class="tarjeta">
-            <h3>Dirección y contacto</h3>
-            <address>
-              <strong>Panadería Tinoco</strong><br>
-              Calle Alatriste 130, Col. Morelos<br>
-              61830 Ario de Rosales, Michoacán, México<br>
-              Tel. <a href="tel:+524434635712">443 463 5712</a><br>
-              <a href="https://www.facebook.com/panaderiatinoco/" rel="noopener" target="_blank">Facebook</a> ·
-              <a href="https://www.instagram.com/panaderiatinoco/" rel="noopener" target="_blank">Instagram @panaderiatinoco</a>
-            </address>
-          </div>
+          <table class="horario">
+            <caption class="visually-hidden">Horario de Panadería Tinoco</caption>
+            <tbody>
+              <tr data-dias="1,2,3,4,5"><th scope="row">Lunes a viernes</th><td>6:00–8:00 a.m.<br>1:30–8:00 p.m.</td></tr>
+              <tr data-dias="6"><th scope="row">Sábado</th><td>6:00–8:00 a.m.</td></tr>
+              <tr data-dias="0"><th scope="row">Domingo</th><td>6:00–8:00 a.m.</td></tr>
+            </tbody>
+          </table>
+          <p class="nota">Temporada navideña: 24 y 31 de diciembre y 6 de enero, horario normal. Cerrado el 25 de diciembre y el 1 de enero.</p>
+          <address class="direccion">
+            <strong>Calle Alatriste 130</strong>
+            Col. Morelos, 61830 Ario de Rosales, Michoacán, México<br>
+            Tel. <a href="tel:+524434635712">443 463 5712</a><br>
+            <a href="https://www.facebook.com/panaderiatinoco/" rel="noopener" target="_blank">Facebook</a> y
+            <a href="https://www.instagram.com/panaderiatinoco/" rel="noopener" target="_blank">Instagram @panaderiatinoco</a>
+          </address>
         </div>
         <div class="mapa">
           <iframe title="Mapa de Panadería Tinoco en Ario de Rosales" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
@@ -344,11 +407,10 @@
       </div>
     </section>
 
-    <section class="seccion faq" id="preguntas">
+    <section class="seccion faq" id="preguntas" aria-labelledby="titulo-faq">
       <div class="wrap">
-        <div class="titulo">
-          <span class="eyebrow">Preguntas frecuentes</span>
-          <h2>Lo que más nos preguntan</h2>
+        <div class="encabezado">
+          <h2 id="titulo-faq">Lo que más nos preguntan</h2>
         </div>
         <details open><summary>¿Dónde está Panadería Tinoco?</summary><p>En Calle Alatriste 130, colonia Morelos, C.P. 61830, Ario de Rosales, Michoacán, México.</p></details>
         <details><summary>¿Cuál es el horario?</summary><p>Abrimos todos los días de 6:00 a 8:00 a.m. De lunes a viernes también abrimos por la tarde, de 1:30 a 8:00 p.m. Sábado y domingo solo abrimos en la mañana.</p></details>
@@ -356,7 +418,7 @@
         <details><summary>¿Qué pan venden y cuánto cuesta?</summary><p>Pan dulce tradicional y bolillo o pan blanco a $7 por pieza en la mañana y $6 en la tarde, y pan de feite a $8 por pieza en ambos turnos.</p></details>
         <details><summary>¿Hacen Rosca de Reyes?</summary><p>Sí. Preparamos Rosca de Reyes artesanal por encargo en varios tamaños. El precio depende del tamaño. Apártala con anticipación en el mostrador o llamando al 443 463 5712.</p></details>
         <details><summary>¿Aceptan pedidos para fiestas o eventos?</summary><p>Sí, tomamos pedidos de pan con anticipación para reuniones, fiestas y eventos. Pide el tuyo en el mostrador o por teléfono al 443 463 5712.</p></details>
-        <details><summary>¿Desde cuándo existe Panadería Tinoco?</summary><p>Desde 2001. La fundó Jorge Luis Tinoco García, quien aprendió el oficio desde niño trabajando en esta misma panadería de Ario de Rosales.</p></details>
+        <details><summary>¿Desde cuándo existe Panadería Tinoco?</summary><p>Desde 2001. La fundó Jorge Luis Tinoco García, quien aprendió el oficio desde niño trabajando en esta misma panadería de Ario de Rosales. Hoy la atiende toda la familia Tinoco Corona.</p></details>
       </div>
     </section>
   </main>
@@ -364,8 +426,9 @@
   <footer class="pie-pagina">
     <div class="wrap">
       <div>
-        <img src="img/logo.webp" width="110" height="99" loading="lazy" alt="Logotipo de Panadería Tinoco: Auténtico sabor artesanal">
-        <p>Auténtico sabor artesanal. Pan tradicional mexicano, 100% ariense, hecho a mano en Ario de Rosales, Michoacán, desde 2001.</p>
+        <img src="img/logo.webp" width="104" height="93" loading="lazy" alt="Logotipo de Panadería Tinoco: Auténtico sabor artesanal">
+        <span class="firma">Familia Tinoco Corona</span>
+        <p>Pan tradicional mexicano, 100% ariense, hecho a mano en Ario de Rosales, Michoacán, desde 2001.</p>
       </div>
       <div>
         <h2>Visítanos</h2>
@@ -375,11 +438,11 @@
         <h2>Síguenos</h2>
         <p><a href="https://www.facebook.com/panaderiatinoco/" rel="noopener" target="_blank">Facebook</a><br><a href="https://www.instagram.com/panaderiatinoco/" rel="noopener" target="_blank">Instagram</a></p>
       </div>
-      <p class="legal">© 2001–<span id="anio-actual">2026</span> Panadería Tinoco · Ario de Rosales, Michoacán, México</p>
+      <p class="legal">© 2001–<span id="anio-actual">2026</span> Panadería Tinoco, Ario de Rosales, Michoacán, México</p>
     </div>
   </footer>
 
-  <a class="btn btn--primario llamar-flotante" href="tel:+524434635712" aria-label="Llamar a Panadería Tinoco">
+  <a class="btn btn--brasa llamar-flotante" href="tel:+524434635712" aria-label="Llamar a Panadería Tinoco">
     <svg aria-hidden="true"><use href="#i-tel"></use></svg>Llamar
   </a>
 
@@ -389,6 +452,8 @@
     <p></p>
   </dialog>
 
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
   <script src="js/app.js"></script>
 </body>
 
