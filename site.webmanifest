@@ -10,6 +10,6 @@
   "start_url": "./",
   "scope": "./",
   "display": "browser",
-  "background_color": "#fbf5ec",
-  "theme_color": "#1b2142"
+  "background_color": "#fcf1e4",
+  "theme_color": "#4a1e0a"
 }

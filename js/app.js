@@ -149,6 +149,61 @@
     scrollTrigger: { trigger: '.portada', start: 'top top', end: 'bottom top', scrub: true }
   });
 
+  /* El sello del logotipo gira un poco al bajar */
+  gsap.from('.sello-logo', { scale: 0, rotate: -60, duration: 1, ease: 'back.out(1.7)', delay: 1.2 });
+  gsap.to('.sello-logo', {
+    rotate: 14, y: 40, ease: 'none',
+    scrollTrigger: { trigger: '.portada', start: 'top top', end: 'bottom top', scrub: true }
+  });
+
+  /* Polvo de harina dorado flotando en la luz del horno */
+  (function () {
+    var lienzo = document.getElementById('harina');
+    if (!lienzo || !lienzo.getContext) return;
+    var ctx = lienzo.getContext('2d');
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var w = 0, h = 0, granos = [], visible = true;
+    function medir() {
+      w = lienzo.clientWidth; h = lienzo.clientHeight;
+      lienzo.width = w * dpr; lienzo.height = h * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = Math.round(Math.min(70, w / 18));
+      granos = [];
+      for (var i = 0; i < n; i++) granos.push(nuevo(true));
+    }
+    function nuevo(inicio) {
+      return {
+        x: Math.random() * w,
+        y: inicio ? Math.random() * h : h + 10,
+        r: 0.6 + Math.random() * 1.8,
+        v: 0.15 + Math.random() * 0.45,
+        d: Math.random() * Math.PI * 2,
+        a: 0.25 + Math.random() * 0.55
+      };
+    }
+    function cuadro() {
+      if (visible) {
+        ctx.clearRect(0, 0, w, h);
+        for (var i = 0; i < granos.length; i++) {
+          var g = granos[i];
+          g.y -= g.v; g.d += 0.01; g.x += Math.sin(g.d) * 0.3;
+          if (g.y < -10) granos[i] = g = nuevo(false);
+          var cerca = 1 - g.y / h;
+          ctx.globalAlpha = g.a * (0.35 + 0.65 * (1 - cerca));
+          ctx.fillStyle = g.r > 1.6 ? '#f8d58e' : '#fcf1e4';
+          ctx.beginPath(); ctx.arc(g.x, g.y, g.r, 0, Math.PI * 2); ctx.fill();
+        }
+      }
+      window.requestAnimationFrame(cuadro);
+    }
+    medir();
+    window.addEventListener('resize', medir);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (e) { visible = e[0].isIntersecting; }).observe(lienzo);
+    }
+    window.requestAnimationFrame(cuadro);
+  })();
+
   /* Cinta de panes que se desliza con el scroll */
   gsap.fromTo('.cinta-pista', { xPercent: 0 }, {
     xPercent: -50, ease: 'none',
@@ -159,11 +214,11 @@
   var cielo = document.querySelector('.cielo');
   var astro = document.querySelector('.astro');
   var cielos = {
-    noche:     { c1: '#121633', c2: '#2b2f5c', astro: '#f3ead8', halo: 'rgba(243,234,216,0.22)', pueblo: 'rgba(10,12,30,0.6)', x: 0.78, y: 0.14 },
-    amanecer:  { c1: '#f4ad95', c2: '#fde3c4', astro: '#ffd27a', halo: 'rgba(255,190,100,0.55)', pueblo: 'rgba(122,66,32,0.28)', x: 0.46, y: 0.7 },
-    manana:    { c1: '#cfe3ee', c2: '#fbeedd', astro: '#fff1c2', halo: 'rgba(255,230,150,0.6)', pueblo: 'rgba(122,66,32,0.2)', x: 0.32, y: 0.08 },
-    tarde:     { c1: '#f3c072', c2: '#fbe6c6', astro: '#ffc46b', halo: 'rgba(255,170,80,0.55)', pueblo: 'rgba(122,66,32,0.3)', x: 0.72, y: 0.26 },
-    anochecer: { c1: '#211c42', c2: '#6a4a72', astro: '#f3ead8', halo: 'rgba(243,234,216,0.2)', pueblo: 'rgba(10,12,30,0.62)', x: 0.14, y: 0.12 }
+    noche:     { c1: '#1c0a03', c2: '#3a1808', astro: '#fcf1e4', halo: 'rgba(252,241,228,0.18)', pueblo: 'rgba(20,6,0,0.6)', x: 0.78, y: 0.14 },
+    amanecer:  { c1: '#e79a45', c2: '#fbdcab', astro: '#fff0c8', halo: 'rgba(255,214,140,0.75)', pueblo: 'rgba(74,30,10,0.38)', x: 0.46, y: 0.7 },
+    manana:    { c1: '#f6dcae', c2: '#fff7ea', astro: '#ffe7a6', halo: 'rgba(240,180,74,0.5)', pueblo: 'rgba(74,30,10,0.18)', x: 0.32, y: 0.08 },
+    tarde:     { c1: '#e9a24c', c2: '#f9dca8', astro: '#fff1cf', halo: 'rgba(255,200,120,0.65)', pueblo: 'rgba(74,30,10,0.34)', x: 0.72, y: 0.26 },
+    anochecer: { c1: '#2a1006', c2: '#6b3214', astro: '#fcf1e4', halo: 'rgba(252,241,228,0.18)', pueblo: 'rgba(20,6,0,0.6)', x: 0.14, y: 0.12 }
   };
 
   function movil() { return window.innerWidth < 860; }

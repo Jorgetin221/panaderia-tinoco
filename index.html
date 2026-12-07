@@ -13,7 +13,8 @@
 
   <link rel="preload" href="fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="preload" as="image" href="img/logo.webp" type="image/webp">
+  <link rel="stylesheet" href="css/style.css?v=4">
   <link rel="preload" as="image" href="img/pan-dulce-canasta.webp" type="image/webp">
 
   <meta property="og:type" content="website">
@@ -33,7 +34,7 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
   <link rel="manifest" href="site.webmanifest">
-  <meta name="theme-color" content="#1b2142">
+  <meta name="theme-color" content="#4a1e0a">
 
   <script type="application/ld+json">
   {
@@ -163,6 +164,7 @@
   <main id="contenido">
 
     <section class="portada" id="inicio" aria-labelledby="titulo-portada">
+      <canvas class="harina-canvas" id="harina" aria-hidden="true"></canvas>
       <div class="wrap">
         <div>
           <p class="estado" id="estado" hidden></p>
@@ -187,6 +189,7 @@
             <path d="M80 112c-14-18 14-30 0-50s14-32 0-52"/>
             <path d="M110 110c-14-18 14-30 0-50s14-32 0-52"/>
           </svg>
+          <img class="sello-logo" src="img/logo.webp" width="132" height="118" alt="">
           <div class="arco">
             <img src="img/pan-dulce-canasta.webp" width="768" height="576" fetchpriority="high"
               alt="Canasta de mimbre llena de pan dulce recién horneado: bolillos, orejas, conchas rosas y galletas">
@@ -454,7 +457,7 @@
 
   <script src="js/vendor/gsap.min.js?v=3.15.1"></script>
   <script src="js/vendor/ScrollTrigger.min.js?v=3.15.1"></script>
-  <script src="js/app.js?v=3"></script>
+  <script src="js/app.js?v=4"></script>
 </body>
 
 </html>

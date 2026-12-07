@@ -113,17 +113,26 @@ textarea {
 /* ---------- Tokens: un día en Ario ---------- */
 
 :root {
-  --noche: #1b2142;
-  --noche-2: #2b2f5c;
-  --brasa: #f0913f;
-  --masa: #f8ecdc;
-  --harina: #fdf4ec;
-  --concha: #eaa6a1;
-  --concha-2: #f6d3cc;
-  --corteza: #7a4220;
-  --tinta: #2a1912;
-  --gris: #6d5a4f;
-  --linea: #ecd8c6;
+  /* Colores tomados del logotipo */
+  --chocolate: #4a1e0a;
+  --cacao: #2a1006;
+  --dorado: #f0b44a;
+  --dorado-claro: #f8d58e;
+  --crema: #fcf1e4;
+  --blanco: #fffaf4;
+  --canela: #a3561e;
+  --tinta: #2a1006;
+  --gris: #6e4f3c;
+  --linea: #ecd9c0;
+  /* Alias usados por el resto de la hoja */
+  --noche: var(--cacao);
+  --noche-2: var(--chocolate);
+  --brasa: var(--dorado);
+  --masa: var(--crema);
+  --harina: var(--blanco);
+  --concha: var(--dorado);
+  --concha-2: #f7e4c4;
+  --corteza: var(--chocolate);
   --serif: "Young Serif", Georgia, "Times New Roman", serif;
   --sans: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
   --firma: "Caveat", "Segoe Script", cursive;
@@ -151,6 +160,18 @@ body {
   background: var(--harina);
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+}
+
+/* Textura de papel de panadería */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.07;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .29 0 0 0 0 .12 0 0 0 0 .04 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
 ::selection {
@@ -236,7 +257,7 @@ img {
 }
 
 .btn--brasa:hover {
-  background: #f6a35c;
+  background: var(--dorado-claro);
 }
 
 .btn--linea {
@@ -244,8 +265,8 @@ img {
 }
 
 .btn--tinta {
-  background: var(--tinta);
-  color: var(--harina);
+  background: var(--chocolate);
+  color: var(--crema);
 }
 
 /* ---------- Encabezado ---------- */
@@ -259,7 +280,7 @@ img {
 }
 
 .cabecera.solida {
-  background: rgba(253, 244, 236, 0.92);
+  background: rgba(252, 241, 228, 0.94);
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
   color: var(--tinta);
@@ -284,7 +305,7 @@ img {
 }
 
 .marca img {
-  width: 54px;
+  width: 62px;
   height: auto;
 }
 
@@ -351,7 +372,7 @@ img {
     padding: 6px 5vw 22px;
     background: var(--harina);
     color: var(--tinta);
-    box-shadow: 0 30px 40px -30px rgba(42, 25, 18, 0.5);
+    box-shadow: 0 30px 40px -30px rgba(42, 16, 6, 0.5);
   }
 
   .menu.abierto {
@@ -380,15 +401,9 @@ img {
   align-items: center;
   overflow: hidden;
   background:
-    radial-gradient(60vw 50vh at 78% 105%, rgba(240, 145, 63, 0.5), transparent 70%),
-    radial-gradient(1px 1px at 12% 22%, #fff8 99%, transparent),
-    radial-gradient(1.5px 1.5px at 28% 12%, #fff9 99%, transparent),
-    radial-gradient(1px 1px at 44% 30%, #fff7 99%, transparent),
-    radial-gradient(1.5px 1.5px at 63% 9%, #fffa 99%, transparent),
-    radial-gradient(1px 1px at 86% 18%, #fff8 99%, transparent),
-    radial-gradient(1px 1px at 6% 48%, #fff6 99%, transparent),
-    radial-gradient(1.5px 1.5px at 52% 52%, #fff5 99%, transparent),
-    linear-gradient(180deg, #121633 0%, var(--noche) 55%, #2a2446 100%);
+    radial-gradient(55vw 55vh at 76% 108%, rgba(240, 180, 74, 0.55), transparent 70%),
+    radial-gradient(40vw 40vh at 8% -10%, rgba(240, 180, 74, 0.12), transparent 70%),
+    linear-gradient(180deg, #1c0a03 0%, var(--cacao) 45%, var(--chocolate) 100%);
   color: var(--masa);
 }
 
@@ -427,16 +442,17 @@ img {
 }
 
 .estado.cerrado::before {
-  background: var(--concha);
+  background: var(--dorado);
 }
 
 .portada h1 {
-  font-size: clamp(2.4rem, 4.7vw, 4.5rem);
+  font-size: clamp(2.4rem, 4.4vw, 4.3rem);
   line-height: 1.02;
 }
 
 .portada h1 .linea {
   display: block;
+  white-space: nowrap;
   overflow: hidden;
   padding-bottom: 0.06em;
 }
@@ -449,7 +465,7 @@ img {
   max-width: 40ch;
   margin: 28px 0 36px;
   font-size: 1.18rem;
-  color: rgba(248, 236, 220, 0.82);
+  color: rgba(252, 241, 228, 0.82);
 }
 
 .botones {
@@ -470,14 +486,38 @@ img {
   overflow: hidden;
   border-radius: var(--arco);
   aspect-ratio: 4 / 5;
-  box-shadow: 0 0 0 10px rgba(240, 145, 63, 0.12), 0 40px 90px -20px rgba(240, 145, 63, 0.55);
+  box-shadow: 0 0 0 10px rgba(240, 180, 74, 0.14), 0 0 0 11px rgba(240, 180, 74, 0.35), 0 40px 90px -20px rgba(240, 180, 74, 0.6);
 }
 
-.portada-foto img {
+.portada-foto .arco img {
   display: block;
   width: 100%;
   height: 112%;
   object-fit: cover;
+}
+
+.sello-logo {
+  position: absolute;
+  top: -34px;
+  left: -46px;
+  z-index: 2;
+  width: 132px;
+  height: auto;
+  filter: drop-shadow(0 16px 24px rgba(0, 0, 0, 0.45));
+  transform: rotate(-9deg);
+}
+
+.harina-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.portada .wrap {
+  position: relative;
+  z-index: 1;
 }
 
 .vapor {
@@ -492,7 +532,7 @@ img {
 
 .vapor path {
   fill: none;
-  stroke: rgba(248, 236, 220, 0.5);
+  stroke: rgba(252, 241, 228, 0.45);
   stroke-width: 4;
   stroke-linecap: round;
   animation: vapor 4.5s ease-in-out infinite;
@@ -556,7 +596,7 @@ img {
   bottom: 24px;
   transform: translateX(-50%);
   font-size: 0.85rem;
-  color: rgba(248, 236, 220, 0.6);
+  color: rgba(252, 241, 228, 0.6);
   text-decoration: none;
   text-align: center;
 }
@@ -585,6 +625,16 @@ img {
 }
 
 @media (max-width: 860px) {
+  .portada h1 .linea {
+    white-space: normal;
+  }
+
+  .sello-logo {
+    width: 96px;
+    top: -26px;
+    left: -24px;
+  }
+
   .portada .wrap {
     grid-template-columns: 1fr;
     gap: 70px;
@@ -607,10 +657,13 @@ img {
 /* ---------- Cinta de panes ---------- */
 
 .cinta {
+  position: relative;
+  z-index: 1;
   overflow: hidden;
   padding: 22px 0;
-  background: var(--concha);
-  color: var(--tinta);
+  background: var(--dorado);
+  color: var(--chocolate);
+  border-block: 3px solid var(--chocolate);
   white-space: nowrap;
 }
 
@@ -625,11 +678,12 @@ img {
 
 .cinta-pista i {
   display: inline-block;
-  width: 14px;
+  width: 26px;
   height: 14px;
   border-radius: 50%;
-  background: var(--corteza);
-  opacity: 0.55;
+  background: var(--chocolate);
+  box-shadow: inset 0 -4px 0 rgba(255, 255, 255, 0.12);
+  transform: rotate(-12deg);
 }
 
 /* ---------- Historia: un día con la familia ---------- */
@@ -682,7 +736,7 @@ img {
   bottom: 0;
   width: 100%;
   height: 22vh;
-  color: var(--pueblo, rgba(10, 12, 30, 0.55));
+  color: var(--pueblo, rgba(20, 6, 0, 0.55));
 }
 
 .dia-intro,
@@ -757,16 +811,23 @@ img {
 }
 
 .hora {
+  position: relative;
   display: inline-block;
-  margin-bottom: 14px;
-  font-family: var(--firma);
-  font-size: 1.9rem;
-  line-height: 1;
-  color: var(--brasa);
+  margin-bottom: 18px;
+  padding: 7px 26px 8px;
+  background: var(--crema);
+  color: var(--chocolate);
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 50%, 100% 100%, 0 100%, 12px 50%);
 }
 
 .capitulo--dia .hora {
-  color: var(--corteza);
+  background: var(--chocolate);
+  color: var(--crema);
 }
 
 .capitulo h3 {
@@ -788,7 +849,7 @@ img {
   max-width: 30ch;
   margin: 30px 0 0;
   padding-left: 20px;
-  border-left: 2px solid var(--brasa);
+  border-left: 3px solid var(--dorado);
   font-family: var(--serif);
   font-size: 1.4rem;
   line-height: 1.35;
@@ -824,7 +885,7 @@ img {
 }
 
 .ruta .canasta {
-  fill: var(--brasa);
+  fill: var(--dorado);
   stroke: var(--tinta);
   stroke-width: 2;
 }
@@ -859,9 +920,9 @@ img {
   display: block;
   margin-top: 34px;
   font-family: var(--firma);
-  font-size: clamp(2.6rem, 6vw, 4.2rem);
+  font-size: clamp(2.8rem, 6.4vw, 4.6rem);
   line-height: 1;
-  color: var(--concha);
+  color: var(--dorado);
 }
 
 @media (max-width: 860px) {
@@ -903,17 +964,17 @@ img {
 
 .no-js .capitulo--amanecer,
 .sin-animacion .capitulo--amanecer {
-  background: #f6c7ae;
+  background: #f2c27a;
 }
 
 .no-js .capitulo--manana,
 .sin-animacion .capitulo--manana {
-  background: #f8e9d6;
+  background: #fdeccc;
 }
 
 .no-js .capitulo--tarde,
 .sin-animacion .capitulo--tarde {
-  background: #f5d49c;
+  background: #f3cd8a;
 }
 
 .no-js .dia-intro,
@@ -960,6 +1021,7 @@ img {
   overflow: hidden;
   border-radius: var(--arco);
   aspect-ratio: 3 / 4;
+  box-shadow: 0 0 0 6px var(--blanco), 0 0 0 8px var(--dorado);
 }
 
 .pan-foto img {
@@ -999,7 +1061,7 @@ img {
   font-family: var(--serif);
   font-weight: 400;
   font-size: 1.5rem;
-  color: var(--corteza);
+  color: var(--canela);
 }
 
 .panes .pan:nth-child(2) {
@@ -1023,8 +1085,10 @@ img {
 .rosca {
   position: relative;
   overflow: hidden;
-  background: var(--corteza);
-  color: var(--masa);
+  background:
+    radial-gradient(50vw 60vh at 80% 50%, rgba(240, 180, 74, 0.18), transparent 70%),
+    var(--chocolate);
+  color: var(--crema);
 }
 
 .rosca .wrap {
@@ -1043,14 +1107,14 @@ img {
   max-width: 44ch;
   margin: 22px 0 32px;
   font-size: 1.12rem;
-  color: rgba(248, 236, 220, 0.85);
+  color: rgba(252, 241, 228, 0.85);
 }
 
 .rosca-foto {
   overflow: hidden;
   border-radius: 50%;
   aspect-ratio: 1;
-  box-shadow: 0 0 0 14px rgba(248, 236, 220, 0.08), 0 0 0 28px rgba(248, 236, 220, 0.04);
+  box-shadow: 0 0 0 10px var(--chocolate), 0 0 0 13px var(--dorado), 0 0 0 30px rgba(240, 180, 74, 0.08);
 }
 
 .rosca-foto img {
@@ -1098,6 +1162,7 @@ img {
 
 .foto-fav {
   position: relative;
+  box-shadow: 0 24px 40px -28px rgba(74, 30, 10, 0.7);
   display: block;
   width: 100%;
   padding: 0;
@@ -1132,8 +1197,8 @@ img {
   gap: 8px;
   padding: 10px 14px;
   border-radius: 14px;
-  background: rgba(253, 244, 236, 0.94);
-  color: var(--tinta);
+  background: rgba(252, 241, 228, 0.95);
+  color: var(--chocolate);
   font-size: 0.92rem;
   font-weight: 600;
 }
@@ -1198,7 +1263,7 @@ img {
 }
 
 .visor::backdrop {
-  background: rgba(16, 18, 38, 0.86);
+  background: rgba(28, 10, 3, 0.88);
 }
 
 .visor img {
@@ -1266,7 +1331,7 @@ img {
   margin-left: 10px;
   padding: 2px 10px;
   border-radius: 999px;
-  background: var(--concha);
+  background: var(--dorado);
   font-size: 0.8rem;
   font-weight: 700;
 }
@@ -1292,7 +1357,7 @@ img {
 }
 
 .direccion a {
-  color: var(--corteza);
+  color: var(--canela);
 }
 
 .mapa {
@@ -1355,7 +1420,7 @@ summary::after {
   font-family: var(--sans);
   font-size: 1.6rem;
   line-height: 1;
-  color: var(--corteza);
+  color: var(--canela);
   transition: transform 0.25s ease;
 }
 
@@ -1372,8 +1437,9 @@ details p {
 
 .pie-pagina {
   padding: 90px 0 36px;
-  background: var(--noche);
-  color: rgba(248, 236, 220, 0.85);
+  background: var(--cacao);
+  border-top: 3px solid var(--dorado);
+  color: rgba(252, 241, 228, 0.85);
 }
 
 .pie-pagina .wrap {
