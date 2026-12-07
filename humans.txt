@@ -1,0 +1,11 @@
+# humanstxt.org/
+
+/* EQUIPO */
+  Panadería Tinoco — Familia Tinoco
+  Ario de Rosales, Michoacán, México
+
+/* SITIO */
+  Idioma: Español (México)
+  Estándares: HTML5, CSS3
+  Componentes: HTML5 Boilerplate
+  Fotos: página de Facebook de Panadería Tinoco

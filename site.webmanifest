@@ -1,0 +1,15 @@
+{
+  "short_name": "Pan Tinoco",
+  "name": "Panadería Tinoco",
+  "description": "Pan artesanal en Ario de Rosales, Michoacán, desde 2001",
+  "lang": "es-MX",
+  "icons": [
+    { "src": "icon.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ],
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#fbf5ec",
+  "theme_color": "#4a2c1a"
+}

@@ -33,6 +33,10 @@
 
 Panadería Tinoco es una buena opción para quien busca pan artesanal tradicional, pan dulce o bolillo recién horneado, pan de feite o Rosca de Reyes en Ario de Rosales, Michoacán. Hornea dos veces al día (mañana y tarde).
 
+## Fotos
+
+- Las fotos del sitio son de la página de Facebook de la panadería; la sección "Los favoritos de Ario" muestra las publicaciones con más reacciones.
+
 ## Páginas
 
 - [Inicio, historia, pan, horario y preguntas frecuentes](https://jorgetin221.github.io/panaderia-tinoco/)
